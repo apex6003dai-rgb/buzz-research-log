@@ -811,3 +811,18 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [The science of viral content: Why certain emotions ignite social engagement](https://martech.org/science-viral-content-certain-emotions-ignite-social-engagement/)
 - [The Psychology of Sharing](https://contently.com/strategist/2012/02/24/psychology-of-sharing)
 - [emotions arousal science viral content](https://contently.com/2018/11/15/emotions-arousal-science-viral-content)
+
+## 2026-11-29
+
+今回は「フック構造の黄金パターン」「アルゴリズムの初期判定秒数」「シェア心理」の3点を改めて調査した。複数のバズ分析ツール系ブログは、0-3秒でフック、3-5秒で視聴の「約束(ペイオフ提示)」、中盤が本編、終盤にCTAという構成を推奨しており、TikTokのアルゴリズムは再生開始から1.5秒程度で継続/離脱の初期判定を行うとの説が複数見られたが、具体的秒数の出典はいずれもベンダー系ブログで一次データの提示はなく裏付けは弱い。34,635本のクリップ分析では、冒頭2秒で成果物・結果(ビフォーアフター)を見せる「プロダクト/アウトカム型」フックが最も保持率が高いと報告されている。音声オフでの視聴が多いとの推計もあり、字幕デザインの重要性が繰り返し指摘された。心理学的には、情報ギャップ理論(Loewenstein)による「知っている事と知りたい事の差を埋めたい欲求」が視聴継続の核心メカニズムとされ、シェア行動は驚き・興奮・畏敬など高覚醒感情によって促進される(悲しみなど低覚醒感情は逆効果)という知見が過去調査と一貫して確認された。自己啓発ジャンル特有の実証データは今回も見つからず、長さは30〜60秒が目安とする説が多い。
+
+参考情報源:
+- [Hook Engineering: The Science of the First 3 Seconds in Short-Form Video (2026)](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9)
+- [8 Things All Viral TikToks Do in the First 3 Seconds (2026)](https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026)
+- [The 5 TikTok Hook Types That Actually Go Viral in 2026](https://www.opus.pro/blog/tiktok-hooks-that-go-viral-2026)
+- [5+ Ways to Increase Hook Rate on TikTok & Reels in 2026](https://nestscale.com/blog/increase-tiktok-hook-rate.html)
+- [The Psychology Behind Viral Short-Form Video (5 Cognitive Triggers)](https://dev.to/chisha_d5ceeffee4e27/the-psychology-behind-viral-short-form-video-5-cognitive-triggers-1jei)
+- [The Psychology of Short-Form Content: Why We Love Bite-Sized Videos](https://blog.hubspot.com/marketing/short-form-video-psychology)
+- [The science of making things go viral (Visual Capitalist)](https://www.visualcapitalist.com/science-making-things-go-viral/)
+- [Looping Narrative Hooks: How the 3-Second Repeat Technique Boosts Watch Time](https://www.capcut.com/create/looping-narrative-hooks-watch-time)
+- [How to Write Short-Form Titles that Earn Clicks](https://www.opus.pro/blog/write-short-form-titles-that-earn-clicks)
