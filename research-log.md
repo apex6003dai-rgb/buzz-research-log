@@ -826,3 +826,19 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [The science of making things go viral (Visual Capitalist)](https://www.visualcapitalist.com/science-making-things-go-viral/)
 - [Looping Narrative Hooks: How the 3-Second Repeat Technique Boosts Watch Time](https://www.capcut.com/create/looping-narrative-hooks-watch-time)
 - [How to Write Short-Form Titles that Earn Clicks](https://www.opus.pro/blog/write-short-form-titles-that-earn-clicks)
+
+## 2026-11-30
+
+今回は「アルゴリズムの評価指標の変化」と「シェア心理の学術的裏付け」を中心に再調査した。TikTokアルゴリズムについては複数のマーケティング系ブログが一致して視聴維持率・完視聴率を最重要信号とするが、2025年以降は「いいね」より「シェア」「保存」の比重が増したとする説が複数見られた。ただし完視聴率が高くても総視聴時間が少なければ伸びないとする逆の指摘もあり、絶対視は禁物。フック構造は0-3秒で主張提示、3-8秒で文脈説明、以降が本編という3部構成が依然定番。心理学面では、情報ギャップ理論(好奇心ギャップ)がクリック・視聴継続を促す一方、ある査読論文はクリックベイト的な煽りが読者に見抜かれ逆にシェアを減らす場合があると指摘しており、安易な多用には注意が必要。シェアを促すのは驚きや興奮など高覚醒感情という知見は今回も一貫していた。
+
+参考情報源:
+- [Hook Engineering: The Science of the First 3 Seconds in Short-Form Video (2026)](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9)
+- [TikTok Hook Formulas That Drive 3-Second Holds](https://www.opus.pro/blog/tiktok-hook-formulas)
+- [What Is a 3 Second Hook? The 2026 Guide for TikTok, Reels & Shorts](https://tlinky.com/3-second-hook/)
+- [TikTok Algorithm Guide 2026: Everything We Know About How Videos Are Ranked (Buffer)](https://buffer.com/resources/tiktok-algorithm/)
+- [TikTok Algorithm 2026: Why Shares and Saves Matter More Than Likes](https://dev.to/stklen/tiktok-algorithm-2026-why-shares-and-saves-matter-more-than-likes-2gb4)
+- [How Does the TikTok Algorithm Work: Myths and Best Practices (Sendible)](https://www.sendible.com/insights/how-does-tiktok-algorithm-work)
+- [Cracking the Code: How TikTok's Algorithm Works and How to Use It (Backstage)](https://backstage.com/magazine/article/tik-tok-algorithm-explained-75091/)
+- [curiosity gap openings dominate top creator videos but visual spectacle runs furthest, data shows](https://www.netinfluencer.com/curiosity-gap-openings-dominate-top-creator-videos-but-visual-spectacle-runs-furthest-data-shows/)
+- [Disagreeable content drives virality (HEC Paris)](https://www.hec.edu/en/dare/tech-ai/disagreeable-content-drives-virality)
+- [When videos become viral: why, how and what consequences (HEC Paris)](https://www.hec.edu/en/when-videos-become-viral-why-how-and-what-consequences)
