@@ -842,3 +842,18 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [curiosity gap openings dominate top creator videos but visual spectacle runs furthest, data shows](https://www.netinfluencer.com/curiosity-gap-openings-dominate-top-creator-videos-but-visual-spectacle-runs-furthest-data-shows/)
 - [Disagreeable content drives virality (HEC Paris)](https://www.hec.edu/en/dare/tech-ai/disagreeable-content-drives-virality)
 - [When videos become viral: why, how and what consequences (HEC Paris)](https://www.hec.edu/en/when-videos-become-viral-why-how-and-what-consequences)
+
+## 2026-12-01
+
+今回は「プラットフォーム間のアルゴリズム差異」と「キャプション(字幕)設計」を重点的に調査した。Instagram Reelsは既存フォロワーへの配信が優先されやすく視聴完了率・視聴割合が重要信号とする説が多い一方、YouTube Shortsはフォロワー有無に関わらず未視聴者への拡散を積極的に行い、2025年以降は総視聴時間より「視聴満足度」を重視するとの説が複数見られた点がTikTokとの差として指摘された。ただしいずれも一次資料の裏付けが弱いマーケティング系ブログが中心で、具体的閾値(完視聴率85%等)は未検証の数値として注意書きされていた。キャプション面では、ショート動画の多くが無音視聴されるため字幕が継続視聴率を左右するという指摘が一貫していたが、85%という無音視聴率の出典は追えなかった。字幕の配置(中央60%か下部30%か)や表示タイミング(音声より0.1〜0.3秒先行)には一次資料が乏しく諸説あり、自分のオーディエンスでのA/Bテストが推奨されていた。共通する実践知は「簡潔な一文」「明確な問いかけ/ティーザー」「検索されやすい語彙の使用」「キーワード詰め込みの回避」。自己啓発ジャンル特有のデータは今回も見当たらなかった。
+
+参考情報源:
+- [Reels vs TikTok vs Shorts: Complete Algorithm Comparison](https://dev.to/stklen/reels-vs-tiktok-vs-shorts-complete-algorithm-comparison-2234)
+- [YouTube Algorithm 2026: How Does It Work and Tips to Optimize](https://www.socialpilot.co/blog/youtube-algorithm)
+- [The State of Short-Form Social Media in 2026 (Metricool)](https://metricool.com/the-state-of-short-form-social-media/)
+- [Reverse-engineering the YouTube Shorts algorithm in 2026](https://dev.to/kyle_clipspeedai/reverse-engineering-the-youtube-shorts-algorithm-in-2026-signals-ml-and-what-actually-moves-the-ep6)
+- [How to Write Viral TikTok Captions with AI: 2026 Playbook](https://dev.to/raxxostudios/how-to-write-viral-tiktok-captions-with-ai-2026-playbook-fhm)
+- [YouTube Shorts Caption & Subtitle Best Practices in 2026 (Opus)](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices)
+- [TikTok Caption Tips to Help You Boost Engagement (Metricool)](https://metricool.com/tiktok-caption-tips-to-help-you-boost-engagement/)
+- [Why Captions Are the Most Underrated Growth Lever in Short-Form Video](https://dev.to/kyle_clipspeedai/why-captions-are-the-most-underrated-growth-lever-in-short-form-video-3ogm)
+- [Why Burned-In Captions Double Your Short Video Watch Time](https://dev.to/clamper_ai/why-burned-in-captions-double-your-short-video-watch-time-402j)
