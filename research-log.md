@@ -857,3 +857,16 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [TikTok Caption Tips to Help You Boost Engagement (Metricool)](https://metricool.com/tiktok-caption-tips-to-help-you-boost-engagement/)
 - [Why Captions Are the Most Underrated Growth Lever in Short-Form Video](https://dev.to/kyle_clipspeedai/why-captions-are-the-most-underrated-growth-lever-in-short-form-video-3ogm)
 - [Why Burned-In Captions Double Your Short Video Watch Time](https://dev.to/clamper_ai/why-burned-in-captions-double-your-short-video-watch-time-402j)
+
+## 2026-12-02
+
+今回は冒頭フックと共有心理に焦点を当てた。2026年の複数ソースで「視聴維持を決めるのは最初の1〜3秒」との見解が一致し、有効パターンとして「結果/ビフォーアフターを先に見せる」「問いを立てて早めに回収するカリオシティギャップ」「ビジュアル+テキスト+ナレーションを重ねる多層フック」「数字で約束を具体化する型」が挙げられていた。共有行動については、強い感情的覚醒(驚き・笑い・不安など)がシェアを誘発するという研究が複数あり、Jonah BergerのSTEPPSフレームワークは「自分を賢く見せたい」という社会的通貨の動機を指摘していた。ただし定量データの多くはベンダー系ブログや要約記事に依拠し、一次研究で検証できたものは限られていた。自己啓発ジャンル特有の知見は見当たらなかった。
+
+参考情報源:
+- [Hook Engineering: The Science of the First 3 Seconds in Short-Form Video (2026)](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9)
+- [The 5 TikTok Hook Types That Actually Go Viral in 2026](https://www.opus.pro/blog/tiktok-hooks-that-go-viral-2026)
+- [What Is a 3 Second Hook? The 2026 Guide for TikTok, Reels & Shorts](https://tlinky.com/3-second-hook/)
+- [YouTube Shorts Hook Formulas That Drive 3-Second Holds](https://www.opus.pro/blog/youtube-shorts-hook-formulas)
+- [The Psychology Behind Viral Short-Form Video: 5 Cognitive Triggers](https://dev.to/chisha_d5ceeffee4e27/the-psychology-behind-viral-short-form-video-5-cognitive-triggers-1jei)
+- [Why Do Some Social Media Posts Go Viral While Others Don't? (Walton College, MIS Quarterly research summary)](https://walton.uark.edu/insights/posts/why_do_some_social_media_posts_go_viral_while_others_dont.php)
+- [Viral Video Ads: Emotional Triggers and Social Media Virality (UGA Grady)](https://grady.uga.edu/research/viral-video-ads-emotional-triggers-and-social-media-virality/)
