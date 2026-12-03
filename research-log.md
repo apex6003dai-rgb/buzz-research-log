@@ -870,3 +870,18 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [The Psychology Behind Viral Short-Form Video: 5 Cognitive Triggers](https://dev.to/chisha_d5ceeffee4e27/the-psychology-behind-viral-short-form-video-5-cognitive-triggers-1jei)
 - [Why Do Some Social Media Posts Go Viral While Others Don't? (Walton College, MIS Quarterly research summary)](https://walton.uark.edu/insights/posts/why_do_some_social_media_posts_go_viral_while_others_dont.php)
 - [Viral Video Ads: Emotional Triggers and Social Media Virality (UGA Grady)](https://grady.uga.edu/research/viral-video-ads-emotional-triggers-and-social-media-virality/)
+
+## 2026-12-03
+
+今回はフック率・完視聴率の測定指標とタイトル心理を調査した。複数ソースが「最初の3秒」を分岐点とし、フック率を「3秒視聴数/インプレッション数」で定義する例が多かったが、業界平均の数値は20〜25%とする説と30〜40%とする説が併存し一致しなかった。長さ別完視聴率も「15〜30秒で約70%」とする表と「15秒未満で92%」という2024年Socialinsider調査引用が矛盾しており、プラットフォーム横断の確定値は見当たらなかった。タイトル・キャプション面では「好奇心・恐れ・欲求」の3要素を含める型や、曖昧な見出しより具体的な結果を約束する見出しが有効との指摘が一致していた。ループ構成については「終わりが始まりに違和感なく戻ること」が重要で、ループ自体より再入可能な構造設計が鍵との説明があった。これらの数値は検証不能なマーケティングブログが出典で、学術的根拠は乏しい。
+
+参考情報源:
+- [Hook Engineering: The Science of the First 3 Seconds in Short-Form Video (2026)](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9)
+- [What Is a 3 Second Hook? The 2026 Guide for TikTok, Reels & Shorts](https://tlinky.com/3-second-hook/)
+- [TikTok Analytics: Which Metrics Actually Move Growth](https://www.opus.pro/blog/tiktok-analytics-metrics-growth)
+- [5+ Ways to Increase Hook Rate on TikTok & Reels in 2026 (Nestscale)](https://nestscale.com/blog/increase-tiktok-hook-rate.html)
+- [TikTok Hook Formulas That Drive 3-Second Holds (Opus)](https://www.opus.pro/blog/tiktok-hook-formulas)
+- [The Ideal TikTok Length & Format for Retention (Data-Backed)](https://www.opus.pro/blog/tiktok-length-format-retention-data)
+- [How to Write Short-Form Titles that Earn Clicks (Opus)](https://www.opus.pro/blog/write-short-form-titles-that-earn-clicks)
+- [How to Write Viral Titles and Descriptions for Shorts in 2026](https://www.clipspeed.ai/blog/how-to-write-viral-titles-descriptions-shorts.html)
+- [Looping Narrative Hooks: How the 3-Second Repeat Technique Boosts Watch Time in AI Short-Form Video (CapCut)](https://www.capcut.com/create/looping-narrative-hooks-watch-time)
