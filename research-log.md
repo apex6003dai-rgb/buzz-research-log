@@ -885,3 +885,17 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [How to Write Short-Form Titles that Earn Clicks (Opus)](https://www.opus.pro/blog/write-short-form-titles-that-earn-clicks)
 - [How to Write Viral Titles and Descriptions for Shorts in 2026](https://www.clipspeed.ai/blog/how-to-write-viral-titles-descriptions-shorts.html)
 - [Looping Narrative Hooks: How the 3-Second Repeat Technique Boosts Watch Time in AI Short-Form Video (CapCut)](https://www.capcut.com/create/looping-narrative-hooks-watch-time)
+
+## 2026-12-04
+
+本日はフック構造・心理トリガー・プラットフォームのランキング要因を横断的に調査した。フック設計では「最初の3秒以内に結果・前提・信頼性シグナルのいずれかを提示する」型が共通して推奨され、カーテシーギャップ(好奇心の空白)やパターン破壊(急なズーム・意外な音・設定転換)が代表的手法とされる。視聴継続・シェアの心理面では「ペイオフを冒頭で明かさず終盤まで引き延ばす」構成、感情の同期によるシェア欲求の喚起、「最後に別動画への誘導をすると離脱が増える」という指摘が目立った。アルゴリズム面ではTikTok・YouTube Shorts共通して完視聴率と総再生時間が最重要シグナルとされ、音声・画面テキストも分類情報として利用される点、字幕がミュート視聴者の完視聴に寄与する点が一致していた。ただし具体的な数値(「65〜84%」等)の多くは出典不明のベンダー発信であり、学術的裏付けは限定的なため参考程度に扱うべきである。
+
+参考情報源:
+- [Hook Engineering: The Science of the First 3 Seconds in Short-Form Video (2026)](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9)
+- [8 Things All Viral TikToks Do in the First 3 Seconds (2026) (Opus)](https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026)
+- [The Psychology Behind Viral Short-Form Video: 5 Cognitive Triggers](https://dev.to/chisha_d5ceeffee4e27/the-psychology-behind-viral-short-form-video-5-cognitive-triggers-1jei)
+- [10 Psychology Hacks to Keep Viewers Watching Until the End (Gyre)](https://gyre.pro/blog/10-psychology-hacks-to-keep-viewers-watching-until-the-end)
+- [The Science of Attention: Creating Short-Form Videos People Won't Skip (Social Media Examiner)](https://www.socialmediaexaminer.com/the-science-of-attention-creating-short-form-videos-people-wont-skip/)
+- [Reverse-Engineering the YouTube Shorts Algorithm in 2026](https://dev.to/kyle_clipspeedai/reverse-engineering-the-youtube-shorts-algorithm-in-2026-signals-ml-and-what-actually-moves-the-ep6)
+- [How Does the YouTube Shorts Algorithm Work in 2026? (vidIQ)](https://vidiq.com/blog/post/youtube-shorts-algorithm)
+- [TikTok Algorithm Explained (Hootsuite)](https://blog.hootsuite.com/tiktok-algorithm/)
