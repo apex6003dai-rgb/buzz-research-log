@@ -899,3 +899,17 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [Reverse-Engineering the YouTube Shorts Algorithm in 2026](https://dev.to/kyle_clipspeedai/reverse-engineering-the-youtube-shorts-algorithm-in-2026-signals-ml-and-what-actually-moves-the-ep6)
 - [How Does the YouTube Shorts Algorithm Work in 2026? (vidIQ)](https://vidiq.com/blog/post/youtube-shorts-algorithm)
 - [TikTok Algorithm Explained (Hootsuite)](https://blog.hootsuite.com/tiktok-algorithm/)
+
+## 2026-12-05
+
+本日は冒頭フックの型、視聴維持・シェアの心理トリガー、プラットフォーム別ランキング要因を再調査した。フック面では「0〜3秒で結果提示・約束・信頼シグナルのいずれかを見せる」構成が各ソースで共通し、好奇心のギャップやパターン破壊(急なズーム・意外な音)が代表的手法とされた。ただしアルゴリズムが何秒で評価するかは1.5秒・1〜3秒など出典間でばらつきがあり未確定。心理トリガーではツァイガルニク効果に基づく未完結感、リアクタンス(「スキップしないで」等の逆説的訴求)、アイデンティティの誇示によるシェア欲求が挙げられた。プラットフォーム比較では、YouTube Shortsは視聴完了率・ループ率・シェアを重視し投稿頻度は非ランキング要因と明言されている一方、TikTokは完視聴率・コメント・保存・シェアが重要とされ、Reelsに関する信頼できる情報は少なかった。多くの数値はベンダー系ブログ発信で一次検証が困難なため、参考情報として留めるべきである。
+
+参考情報源:
+- [Hook Engineering: The Science of the First 3 Seconds in Short-Form Video (2026)](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9)
+- [TikTok Hook Formulas That Drive 3-Second Holds (Opus)](https://www.opus.pro/blog/tiktok-hook-formulas)
+- [What Is a 3 Second Hook? The 2026 Guide for TikTok, Reels & Shorts](https://tlinky.com/3-second-hook/)
+- [The Psychology Behind Viral Short-Form Video: 5 Cognitive Triggers](https://dev.to/chisha_d5ceeffee4e27/the-psychology-behind-viral-short-form-video-5-cognitive-triggers-1jei)
+- [10 Psychology Hacks to Keep Viewers Watching Until the End (Gyre)](https://gyre.pro/blog/10-psychology-hacks-to-keep-viewers-watching-until-the-end)
+- [The Science of Attention: Creating Short-Form Videos People Won't Skip (Social Media Examiner)](https://www.socialmediaexaminer.com/the-science-of-attention-creating-short-form-videos-people-wont-skip/)
+- [YouTube Shorts Algorithm Explained + Tips to Grow in 2026 (Metricool)](https://metricool.com/youtube-shorts-algorithm)
+- [Reels vs TikTok vs Shorts: Complete Algorithm Comparison](https://dev.to/stklen/reels-vs-tiktok-vs-shorts-complete-algorithm-comparison-2234)
