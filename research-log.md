@@ -913,3 +913,17 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [The Science of Attention: Creating Short-Form Videos People Won't Skip (Social Media Examiner)](https://www.socialmediaexaminer.com/the-science-of-attention-creating-short-form-videos-people-wont-skip/)
 - [YouTube Shorts Algorithm Explained + Tips to Grow in 2026 (Metricool)](https://metricool.com/youtube-shorts-algorithm)
 - [Reels vs TikTok vs Shorts: Complete Algorithm Comparison](https://dev.to/stklen/reels-vs-tiktok-vs-shorts-complete-algorithm-comparison-2234)
+
+## 2026-12-06
+
+本日は冒頭フックではなく動画全体の「構成パターン」に焦点を当てた。複数の2026年ソースで、ショート動画は「フック(0〜2秒)→ヒント・予告(2〜5秒)→本編→CTA」の三段構成が基本型とされ、視覚的な場面転換が入るたびに視聴者の注意がリセットされ数秒分の継続視聴を稼げるという説明があった。構成バリエーションとしては、視聴維持率を上げるための「ジェットコースター構成」(テンポの緩急を意図的に作る)、FAQ型のように一問一答で完結させるリスティクル形式、同じパターンを繰り返すシリーズ化によってフォロワーに型を学習させる手法が挙げられていた。一方でナラティブループ(オープンエンドで終わらせ再生に誘導する構成)を直接検証したデータは見つからず、効果の実証は乏しい。多くの主張はCapCutやOpusなど制作ツール・マーケティング企業のブログに基づく経験則であり、学術的な裏付けは限定的なため参考情報として扱うべきである。
+
+参考情報源:
+- [バズる動画の作り方:2026年の実践ガイド (PixVerse)](https://pixverse.ai/ja/blog/how-to-create-a-viral-video)
+- [TikTokスクリプトの書き方|バズる動画は「構成」が9割という話 (Nemo)](https://www.nemovideo.com/ja-JP/blog/tiktok-script-guide)
+- [TikTok How to Buzz Video 2026 Edition (CapCut)](https://www.capcut.com/resource/how-to-make-viral-tiktok-videos-2026)
+- [Why Micro-Storytelling Reels Under 7 Seconds Are Dominating TikTok and Instagram in 2026 (CapCut)](https://www.capcut.com/create/micro-storytelling-reels-under-7-seconds)
+- [Short-Form Video Algorithm Changes in 2026: What AI Video Creators Need to Know (CapCut)](https://www.capcut.com/create/short-form-video-algorithm-changes-2026)
+- [The Best Structure for Short-Form Videos: A Guide to Creating Engaging Content (Fiverr)](https://block.fiverr.com/resources/guides/video-animation/short-form-videos)
+- [From Article to Short-Form Video That Holds Attention (Search Engine Journal)](https://www.searchenginejournal.com/from-article-to-short-form-video-that-holds-attention/)
+- [The Ideal TikTok Length & Format for Retention (Data-Backed) (Opus)](https://www.opus.pro/blog/tiktok-length-format-retention-data)
