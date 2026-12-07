@@ -927,3 +927,17 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [The Best Structure for Short-Form Videos: A Guide to Creating Engaging Content (Fiverr)](https://block.fiverr.com/resources/guides/video-animation/short-form-videos)
 - [From Article to Short-Form Video That Holds Attention (Search Engine Journal)](https://www.searchenginejournal.com/from-article-to-short-form-video-that-holds-attention/)
 - [The Ideal TikTok Length & Format for Retention (Data-Backed) (Opus)](https://www.opus.pro/blog/tiktok-length-format-retention-data)
+
+## 2026-12-07
+
+本日はアルゴリズムの評価指標とフック手法を中心に再調査した。複数の2026年ソースが「視聴維持率・総再生時間」を最重要信号としつつ、2025年以降は「いいね」より「シェア」「保存」の比重が増したと一致して指摘していた。理由として、シェア・保存はDM送信やあとで見返す意図を示す強い関与シグナルであり、アルゴリズムが新規視聴者への拡散価値を高く見積もるためと説明されていた。フック面では「0〜3秒で結果・約束・信頼シグナルを提示する」型が定番で、MrBeastチームが多用するとされる「パターン破壊(急なズーム・音の切り替え)」も再度挙げられたが、具体的な比率(89%等)は出典不明のまま。投稿初期(15分〜数時間)の反応が拡散範囲を左右するという早期評価の重要性も複数ソースで共通していた。ただし数値の大半は検証困難なマーケティングブログ発信であり、学術的根拠は乏しいため参考情報として扱うべきである。
+
+参考情報源:
+- [Hook Engineering: The Science of the First 3 Seconds in Short-Form Video (2026)](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9)
+- [TikTok Hook Formulas That Drive 3-Second Holds (Opus)](https://www.opus.pro/blog/tiktok-hook-formulas)
+- [YouTube Shorts Hook Formulas That Drive 3-Second Holds (Opus)](https://www.opus.pro/blog/youtube-shorts-hook-formulas)
+- [The 7 Hook Categories Behind Every Viral Video](https://dev.to/wedgemethoddev/the-7-hook-categories-behind-every-viral-video-4771)
+- [TikTok Algorithm 2026: Why Shares and Saves Matter More Than Likes](https://dev.to/stklen/tiktok-algorithm-2026-why-shares-and-saves-matter-more-than-likes-2gb4)
+- [TikTok Algorithm Guide 2026: Everything We Know About How Videos Are Ranked (Buffer)](https://buffer.com/resources/tiktok-algorithm/)
+- [What Content Creators Need to Know About TikTok's New Algorithm in 2026 (Opus)](https://www.opus.pro/blog/tiktoks-new-algorithm-2026)
+- [「バズる」ショート動画の条件 TikTok時代の勝者たちが明かした「3つの要素」とは](https://www.advertimes.com/?p=507293)
