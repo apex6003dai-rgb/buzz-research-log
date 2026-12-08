@@ -941,3 +941,17 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [TikTok Algorithm Guide 2026: Everything We Know About How Videos Are Ranked (Buffer)](https://buffer.com/resources/tiktok-algorithm/)
 - [What Content Creators Need to Know About TikTok's New Algorithm in 2026 (Opus)](https://www.opus.pro/blog/tiktoks-new-algorithm-2026)
 - [「バズる」ショート動画の条件 TikTok時代の勝者たちが明かした「3つの要素」とは](https://www.advertimes.com/?p=507293)
+
+## 2026-12-08
+
+本日はタイトル・キャプションの付け方と、視聴者が「シェアしたくなる」心理的要因を調査した。マーケティング系記事では、共感性(視聴者が感じていても言葉にできなかった感情に触れる)がフックとして有効、タイトルは数字・悩み・解決策を組み合わせる定型、短く瞬時に認識できる文字数に収める、検索されやすいキーワードを前半に置く、といった実務的なコツが共通して挙げられていた。一方、学術側では2026年6月公開のMIS Quarterly掲載研究(289名対象)が、シェアはコンテンツの内容そのものより「強い感情反応」の有無に左右されると報告し、ユーモアや興奮などの感情が識別シグナルとなり社会的つながりを強めるためだと説明する。また覚醒度(arousal)が感情の正負より重要で、喜び・驚嘆(awe)などポジティブな高覚醒感情が最も転送されやすく、怒りや嫌悪も退屈なコンテンツより転送されやすいという従来知見(Guadagno等)も裏付けられた。ただし研究者は、感情への過度な最適化が短期的な再生数を伸ばす一方、長期的な信頼やブランド持続性を損なうリスクがあると警告しており、実務上はこの点を踏まえて設計すべきである。
+
+参考情報源:
+- [何が動画をバイラルにするのか (veo3ai)](https://www.veo3ai.io/ja/blog/what-makes-a-video-go-viral)
+- [YouTubeショート動画に最適なタイトルを書く方法 (buildmyplays)](https://buildmyplays.com/ja/youtube-shorts-titles/)
+- [The Art and Science of Viral Videos (HubSpot)](https://blog.hubspot.com/marketing/art-science-viral-videos)
+- [Why Do Some Social Media Posts Go Viral While Others Don't? (University of Arkansas Walton)](https://walton.uark.edu/insights/posts/why_do_some_social_media_posts_go_viral_while_others_dont.php)
+- [Viral Video Ads: Emotional Triggers and Social Media Virality (UGA Grady)](https://grady.uga.edu/research/viral-video-ads-emotional-triggers-and-social-media-virality/)
+- [What Makes Internet Video Go Viral (British Psychological Society Research Digest)](https://bps.org.uk/research-digest/what-makes-internet-video-go-viral)
+- [The Secret to Online Success: What Makes Content Go Viral (Scientific American)](https://www.scientificamerican.com/article/the-secret-to-online-success-what-makes-content-go-viral/)
+- [What Makes Positive Content Go Viral (Greater Good, UC Berkeley)](https://greatergood.berkeley.edu/article/item/what_makes_positive_content_go_viral)
