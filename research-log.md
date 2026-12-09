@@ -955,3 +955,15 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [What Makes Internet Video Go Viral (British Psychological Society Research Digest)](https://bps.org.uk/research-digest/what-makes-internet-video-go-viral)
 - [The Secret to Online Success: What Makes Content Go Viral (Scientific American)](https://www.scientificamerican.com/article/the-secret-to-online-success-what-makes-content-go-viral/)
 - [What Makes Positive Content Go Viral (Greater Good, UC Berkeley)](https://greatergood.berkeley.edu/article/item/what_makes_positive_content_go_viral)
+
+## 2026-12-09
+
+本日は各プラットフォームのアルゴリズム傾向の違いと視聴完了率のデータを調査した。2026年の複数ソースによると、TikTokは未フォローアカウントの動画も行動ベースで推薦する「For You」中心で総リーチが最大、Instagram Reelsはフォロワー優先配信でコメント・シェア数と総合エンゲージメント率が最高、YouTube Shortsは検索性に優れ投稿後30〜90日以上再生され続ける長寿命が特徴とされた(対してTikTokの旬は2〜7日程度との指摘もある)。完了率については、7秒程度の動画は約89%が最後まで視聴されるが10分動画では8%程度まで低下するというデータ、TikTok全体の平均完了率は64%・YouTube Shortsは58%という数値も見られた。ただし完了率が高くても総再生時間は短くなる場合があり、15秒前後の動画が総視聴時間で7秒動画を上回るとの指摘もあるため、尺の最適化は単純な完了率最大化とは異なる判断が必要。数値の多くはマーケティングツール企業のブログに基づき、プラットフォーム公式の裏付けは乏しいため参考情報として扱うべきである。
+
+参考情報源:
+- [Reels vs TikTok vs Shorts: Complete Algorithm Comparison](https://dev.to/stklen/reels-vs-tiktok-vs-shorts-complete-algorithm-comparison-2234)
+- [The State of Short-Form Social Media in 2026 (Metricool)](https://metricool.com/the-state-of-short-form-social-media/)
+- [TikTok vs. Reels vs. Shorts: 2026 Engagement Data (Socialinsider)](https://www.socialinsider.io/blog/tiktok-vs-reels-vs-shorts/amp/)
+- [TikTok Video Completion Rate by Video Length (TT Calculator)](https://ttcalculator.net/data/engagement/completion-rate-by-video-length/)
+- [Video Completion Rate (Klap)](https://klap.app/blog/video-completion-rate)
+- [YouTube Shorts Algorithm in 2026: What Actually Determines Whether Your Clip Gets Pushed](https://dev.to/kyle_clipspeedai/youtube-shorts-algorithm-in-2026-what-actually-determines-whether-your-clip-gets-pushed-1g3g)
