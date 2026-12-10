@@ -967,3 +967,16 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [TikTok Video Completion Rate by Video Length (TT Calculator)](https://ttcalculator.net/data/engagement/completion-rate-by-video-length/)
 - [Video Completion Rate (Klap)](https://klap.app/blog/video-completion-rate)
 - [YouTube Shorts Algorithm in 2026: What Actually Determines Whether Your Clip Gets Pushed](https://dev.to/kyle_clipspeedai/youtube-shorts-algorithm-in-2026-what-actually-determines-whether-your-clip-gets-pushed-1g3g)
+
+## 2026-12-10
+
+本日はフックと視聴維持率(リテンション)にまつわる心理学的要因を調査した。複数の実践者ブログによると、最初の1〜3秒が継続視聴を左右するため、前置きの説明を省き結論や最も刺激的な場面を先出しする「ジャンプイン」構成が推奨される。バズる動画の平均完了率は70%超との報告もある。心理学的トリガーとしては、Loewensteinの情報ギャップ理論に基づく「好奇心のギャップ」と、未完了のタスクを記憶しやすいツァイガルニク効果を利用した「オープンループ」(結論を先延ばしして視聴を引き延ばす構成)が多くの解説で共通して挙げられた。また視聴者の大半が無音で視聴するため、字幕・テロップの有無が維持率に直結するとの指摘も複数あった。ただし具体的な数値の多くはマーケティングツール企業のブログによるもので、プラットフォーム公式の裏付けは乏しく参考情報として扱うべきである。
+
+参考情報源:
+- [Hook Engineering: The Science of the First 3 Seconds in Short-Form Video (2026)](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9)
+- [viral video hooks youtube shorts (vidiq)](https://vidiq.com/blog/post/viral-video-hooks-youtube-shorts/)
+- [How to make your video go viral in 2025 (Podcastle)](https://podcastle.ai/blog/how-to-make-a-viral-video)
+- [how does youtube shorts algorithm work (Shortimize)](https://www.shortimize.com/blog/how-does-youtube-shorts-algorithm-work))
+- [The Psychology Behind Viral Short-Form Video: 5 Cognitive Triggers (DEV Community)](https://dev.to/chisha_d5ceeffee4e27/the-psychology-behind-viral-short-form-video-5-cognitive-triggers-1jei)
+- [The Psychology Behind Viral Video Hooks: 10 Formulas That Work (DEV Community)](https://dev.to/wedgemethoddev/the-psychology-behind-viral-video-hooks-10-formulas-that-work-b0e)
+- [YouTube Shorts: Hooks and Curiosity Loops That Explode Your Views (Social Media Examiner)](https://www.socialmediaexaminer.com/youtube-shorts-hooks-and-curiosity-loops-that-explode-your-views/)
