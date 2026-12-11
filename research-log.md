@@ -980,3 +980,15 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [The Psychology Behind Viral Short-Form Video: 5 Cognitive Triggers (DEV Community)](https://dev.to/chisha_d5ceeffee4e27/the-psychology-behind-viral-short-form-video-5-cognitive-triggers-1jei)
 - [The Psychology Behind Viral Video Hooks: 10 Formulas That Work (DEV Community)](https://dev.to/wedgemethoddev/the-psychology-behind-viral-video-hooks-10-formulas-that-work-b0e)
 - [YouTube Shorts: Hooks and Curiosity Loops That Explode Your Views (Social Media Examiner)](https://www.socialmediaexaminer.com/youtube-shorts-hooks-and-curiosity-loops-that-explode-your-views/)
+
+## 2026-12-11
+
+本日はタイトル・キャプションの付け方とアルゴリズムが重視するシグナルを調査した。複数の実践者解説によると、2026年時点ではTikTok・YouTube Shortsともに「視聴完了率」「リワォッチ(繰り返し再生)」に加え「シェア・保存数」が「いいね」より重視される傾向が強まっているとされ、ある解説では各行動に重み付けスコア(リワォッチ10、完了8、シェア6、コメント4など)を与えるツールもあるという。タイトル・キャプションについては、心理学者Loewensteinの情報ギャップ理論を応用した「好奇心のギャップ」設計が共通して推奨され、「結論を言わずに結末だけ示す」「具体的すぎず曖昧すぎないギャップを作る」ことが鍵とされる。ギャップを開いたのに動画内で回収できないと離脱率(スワイプアウェイ)が悪化し逆に逆効果になる点も複数ソースで指摘された。これらの数値や重み付けは主にマーケティングツール企業のブログに基づくもので、プラットフォーム公式の裏付けは乏しいため参考情報として扱うべきである。
+
+参考情報源:
+- [Hook Engineering: The Science of the First 3 Seconds in Short-Form Video (2026)](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9)
+- [8 Things All Viral TikToks Do in the First 3 Seconds (2026) (Opus)](https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026)
+- [TikTok Algorithm 2026: Why Shares and Saves Matter More Than Likes (DEV Community)](https://dev.to/stklen/tiktok-algorithm-2026-why-shares-and-saves-matter-more-than-likes-2gb4)
+- [How Does the YouTube Shorts Algorithm Work in 2026? (vidIQ)](https://vidiq.com/blog/post/youtube-shorts-algorithm/)
+- [The YouTuber's Guide to the Curiosity Gap (Descript)](https://www.descript.com/blog/article/the-youtubers-guide-to-the-curiosity-gap-how-to-keep-your-audiences-interest)
+- [How to Write Curiosity Gap Headlines That Get More Clicks in 2026 (Joyspace)](https://joyspace.ai/curiosity-gap-headlines-impossible-ignore)
