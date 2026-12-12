@@ -992,3 +992,15 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [How Does the YouTube Shorts Algorithm Work in 2026? (vidIQ)](https://vidiq.com/blog/post/youtube-shorts-algorithm/)
 - [The YouTuber's Guide to the Curiosity Gap (Descript)](https://www.descript.com/blog/article/the-youtubers-guide-to-the-curiosity-gap-how-to-keep-your-audiences-interest)
 - [How to Write Curiosity Gap Headlines That Get More Clicks in 2026 (Joyspace)](https://joyspace.ai/curiosity-gap-headlines-impossible-ignore)
+
+## 2026-12-12
+
+本日は冒頭フックの作り方と、視聴完了・シェアを促す心理トリガーを中心に調査した。複数の解説記事によると、視聴者が離脱するかの判断は1〜3秒程度と非常に短く、動詞から始める・結果を先に見せるなど「中盤から始める(in medias res)」構成が離脱防止に有効とされる。また心理学的トリガーとしてはLoewensteinの情報ギャップ理論とZeigarnik効果(未完了課題はより記憶・気になりやすい)が繰り返し引用され、「オープンループ」を冒頭で複数張り、動画終盤で回収する構成が視聴維持率を高めるとされている。ただしループが大きすぎると「釣り」と受け取られ逆効果になる点、同じ手法を多用すると視聴者が学習して効かなくなる点も指摘されていた。日本語ソースでは、フック→展開→回収の三段構成やトレンド音源の活用、既存の「型」をそのまま使う手法が紹介されていたが、具体的な数値(維持率60%基準など)はプラットフォーム公式の裏付けがなく、実践者ブログの推測にとどまる点に注意が必要。
+
+参考情報源:
+- [Hook Engineering: The Science of the First 3 Seconds in Short-Form Video (2026) (dev.to)](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9)
+- [8 Things All Viral TikToks Do in the First 3 Seconds (2026) (Opus)](https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026)
+- [Open Loops: The Scroll-Stopping Trick (Socialync)](https://www.socialync.io/blog/open-loops-in-content-2026)
+- [The Psychology Behind Viral Short-Form Video: 5 Cognitive Triggers (dev.to)](https://dev.to/chisha_d5ceeffee4e27/the-psychology-behind-viral-short-form-video-5-cognitive-triggers-1jei)
+- [How to Use Open Loop Technique to Keep Viewers Watching Until the End (Joyspace)](https://joyspace.ai/open-loop-technique-force-viewers-watch-end)
+- [TikTokでバズる動画の作り方2026年版 (CapCut)](https://www.capcut.com/ja-jp/resource/how-to-make-viral-tiktok-videos-2026)
