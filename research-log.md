@@ -1004,3 +1004,15 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [The Psychology Behind Viral Short-Form Video: 5 Cognitive Triggers (dev.to)](https://dev.to/chisha_d5ceeffee4e27/the-psychology-behind-viral-short-form-video-5-cognitive-triggers-1jei)
 - [How to Use Open Loop Technique to Keep Viewers Watching Until the End (Joyspace)](https://joyspace.ai/open-loop-technique-force-viewers-watch-end)
 - [TikTokでバズる動画の作り方2026年版 (CapCut)](https://www.capcut.com/ja-jp/resource/how-to-make-viral-tiktok-videos-2026)
+
+## 2026-12-13
+
+本日はフックのタイミング、完了率・リワォッチ等のアルゴリズム重視シグナル、シェア心理を調査した。英語圏ブログでは冒頭3秒で「前提・信頼性・結果の予告」を提示すべきとされるが、実際の離脱判断は1.3〜1.7秒という説もあり数値は一致しない。無音視聴が約4割を占めるため字幕表示も必須との指摘が多い。アルゴリズムは完了率・リワォッチ率が最重視され、いいねよりシェア・保存の比重が増している傾向は複数ソースで共通するが、「完了率70%で拡散」等の具体値は未検証の推測が多い。日本語記事では「知りたい」「共感したい」「刺激を受けたい」という3種の視聴者インサイトへの訴求と、共感とギャップ(驚き)の組み合わせがバズの鍵とされた。全体として、実務ブログの再現性のない数値が多く、学術的根拠は限定的である点に注意。
+
+参考情報源:
+- [Hook Engineering: The Science of the First 3 Seconds in Short-Form Video (2026) (dev.to)](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9)
+- [8 Things All Viral TikToks Do in the First 3 Seconds (2026) (Opus)](https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026)
+- [TikTok Algorithm 2026: Why Shares and Saves Matter More Than Likes (dev.to)](https://dev.to/stklen/tiktok-algorithm-2026-why-shares-and-saves-matter-more-than-likes-2gb4)
+- [Retention as New PageRank: TikTok's 2026 Mathematics of Viral SEO (webscraft.org)](https://webscraft.org/en/blog/retention-tse-noviy-pagerank-povedinkove-seo-ta-matematika-populyarnosti-tiktok-u-2026)
+- [The Anatomy of a Viral TikTok in 2026: What 13.5M Clips Reveal (Opus)](https://www.opus.pro/blog/anatomy-of-a-viral-tiktok-2026)
+- [「動画」をバズらせるのに必要な"ギャップ" (幻冬舎GOLD ONLINE)](https://gentosha-go.com/articles/-/59913)
