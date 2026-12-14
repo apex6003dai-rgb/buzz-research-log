@@ -1016,3 +1016,15 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [Retention as New PageRank: TikTok's 2026 Mathematics of Viral SEO (webscraft.org)](https://webscraft.org/en/blog/retention-tse-noviy-pagerank-povedinkove-seo-ta-matematika-populyarnosti-tiktok-u-2026)
 - [The Anatomy of a Viral TikTok in 2026: What 13.5M Clips Reveal (Opus)](https://www.opus.pro/blog/anatomy-of-a-viral-tiktok-2026)
 - [「動画」をバズらせるのに必要な"ギャップ" (幻冬舎GOLD ONLINE)](https://gentosha-go.com/articles/-/59913)
+
+## 2026-12-14
+
+本日は冒頭フックの型と、視聴維持・エンゲージメントに関わるアルゴリズム傾向、シェア心理を中心に調査した。日本語記事では、冒頭1.5秒前後でフックの差が結果を左右したという検証例が紹介され、「私がこれをやった方法」型や「〇〇に聞いてみた」型など型化されたフック表現が繰り返し挙げられている。アルゴリズム面では、いいねより保存・シェアが重視される傾向、TikTokがまず既存フォロワーへ優先配信するという説明が見られた。英語圏ブログでは最初の1〜3秒で好奇心・新規性・共感を刺激し、その約束を動画内で回収することが重要とされ、Clutchの調査では55%の消費者が「惹きつけるフックがあればスクロールを止める」と回答している。感情的・共感的なコンテンツほど短尺でも強く感情を喚起しやすく、人づてのシェアはアルゴリズム経由の拡散より重みを持つという指摘もあった。一方、「維持率60%基準」「音声なし視聴85%」等の具体的数値は出典が明示されない推測が多く、公式発表による裏付けがない点は引き続き注意が必要。
+
+参考情報源:
+- [TikTokでバズる方法|伸びる動画の作り方&アルゴリズム攻略【保存版】](https://www.theckb.com/archive/how-to-go-viral-on-tik-tok/)
+- [2026年版:TikTokでバズる方法 (nemovideo)](https://www.nemovideo.com/ja-JP/blog/social-media-video/how-to-go-viral-on-tiktok)
+- [how to instantly hook viewers on youtube shorts (pollo.ai)](https://pollo.ai/ja/hub/how-to-instantly-hook-viewers-on-youtube-shorts)
+- [Hook Engineering: The Science of the First 3 Seconds in Short-Form Video (2026) (dev.to)](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9)
+- [The Anatomy of a Great Hook: How to Grab (and Keep) Attention in 2026 (Buffer)](https://buffer.com/resources/good-hooks/)
+- [Short-form video content survey (Clutch)](https://clutch.co/resources/short-form-video-content)
