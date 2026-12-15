@@ -1028,3 +1028,15 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [Hook Engineering: The Science of the First 3 Seconds in Short-Form Video (2026) (dev.to)](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9)
 - [The Anatomy of a Great Hook: How to Grab (and Keep) Attention in 2026 (Buffer)](https://buffer.com/resources/good-hooks/)
 - [Short-form video content survey (Clutch)](https://clutch.co/resources/short-form-video-content)
+
+## 2026-12-15
+
+本日は冒頭フックのタイミングとアルゴリズムが重視するシグナルを中心に調査した。英語圏の実践者ブログでは、TikTok等のアルゴリズムは約1.5秒時点で初期判定を行い、フック自体は3秒以内に「前提・信頼性・結果の予告」のいずれかを提示すべきとの説が繰り返し見られた。構成面では「フック(0〜3秒)→文脈(3〜10秒)→本編」の3段階テンプレートが定番とされる。アルゴリズム面では、完了率・リワッチ(再視聴)が最重要シグナルとされ、近年は「いいね」より「シェア・保存」の比重が増している点が複数ソースで一致していた。YouTube Shortsでは視聴者の少数グループへの先行配信(シードテスト)を経て、反応が弱いと拡散が止まる仕組みが説明されている。視聴者の多くが無音視聴するため字幕・テロップの有無が維持率を左右するとの指摘もあった。ただし具体的な秒数や閾値の多くはマーケティングツール企業のブログに基づく推測であり、プラットフォーム公式の裏付けは乏しい点に留意が必要。
+
+参考情報源:
+- [Hook Engineering: The Science of the First 3 Seconds in Short-Form Video (2026)](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9)
+- [8 Things All Viral TikToks Do in the First 3 Seconds (2026) (Opus)](https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026)
+- [Short-Form Video Structure: Hook, Body, Payoff (Socialync)](https://www.socialync.io/blog/short-form-video-structure-guide-2026.md)
+- [TikTok Algorithm 2026: Why Shares and Saves Matter More Than Likes (dev.to)](https://dev.to/stklen/tiktok-algorithm-2026-why-shares-and-saves-matter-more-than-likes-2gb4)
+- [Reverse Engineering the YouTube Shorts Algorithm in 2026 (dev.to)](https://dev.to/kyle_clipspeedai/reverse-engineering-the-youtube-shorts-algorithm-in-2026-signals-ml-and-what-actually-moves-the-ep6)
+- [How Does the YouTube Shorts Algorithm Work in 2026? (vidIQ)](https://vidiq.com/blog/post/youtube-shorts-algorithm/)
