@@ -1040,3 +1040,15 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [TikTok Algorithm 2026: Why Shares and Saves Matter More Than Likes (dev.to)](https://dev.to/stklen/tiktok-algorithm-2026-why-shares-and-saves-matter-more-than-likes-2gb4)
 - [Reverse Engineering the YouTube Shorts Algorithm in 2026 (dev.to)](https://dev.to/kyle_clipspeedai/reverse-engineering-the-youtube-shorts-algorithm-in-2026-signals-ml-and-what-actually-moves-the-ep6)
 - [How Does the YouTube Shorts Algorithm Work in 2026? (vidIQ)](https://vidiq.com/blog/post/youtube-shorts-algorithm/)
+
+## 2026-12-16
+
+本日はタイトル・キャプションの付け方とプラットフォーム間の違いを中心に調査した。YouTube Shortsのタイトルはキャプション欄としてほぼ全文が表示され、キーワードを前に置いた検索最適化が重視される一方、字数目安は70〜100字程度とソースにより幅がある。Instagram Reelsは「もっと見る」で折り畳まれるまでの約125文字が勝負とされ、ハッシュタグより本文中のキーワードが配信先選定に効くという指摘が複数あった。シェア心理面では、面白さ・実用性・意外性・感情的共鳴の4要素がシェアされやすいコンテンツに共通するとされる。アルゴリズム面では完了率・リワッチに加えシェアが最重要シグナルとする説が多いが、プラットフォームにより重視指標が異なる(TikTok=視聴時間、Reels=保存・シェア、Shorts=維持率)との比較もあった。いずれも出典はツールベンダー系ブログが中心で、公式発表による裏付けは限定的な点に注意。
+
+参考情報源:
+- [8 Things All Viral TikToks Do in the First 3 Seconds (2026) (Opus)](https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026)
+- [TikTok Hook Formulas That Drive 3-Second Holds (Opus)](https://www.opus.pro/blog/tiktok-hook-formulas)
+- [YouTube Shorts Caption & Subtitle Best Practices in 2026 (Opus)](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices)
+- [How to Write the Best Titles for YouTube Shorts (vidIQ)](https://vidiq.com/blog/post/youtube-shorts-titles/)
+- [Instagram Reels Caption & Subtitle Best Practices in 2026 (Opus)](https://www.opus.pro/blog/instagram-reels-caption-subtitle-best-practices)
+- [Creator Corner: YouTube vs Instagram vs TikTok Caption Best Practices (Opus)](https://www.opus.pro/blog/youtube-vs-instagram-vs-tiktok-caption-best-practices)
