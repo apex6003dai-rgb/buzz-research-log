@@ -1052,3 +1052,17 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [How to Write the Best Titles for YouTube Shorts (vidIQ)](https://vidiq.com/blog/post/youtube-shorts-titles/)
 - [Instagram Reels Caption & Subtitle Best Practices in 2026 (Opus)](https://www.opus.pro/blog/instagram-reels-caption-subtitle-best-practices)
 - [Creator Corner: YouTube vs Instagram vs TikTok Caption Best Practices (Opus)](https://www.opus.pro/blog/youtube-vs-instagram-vs-tiktok-caption-best-practices)
+
+## 2026-12-17
+
+本日は完了率・シェアを軸にしたアルゴリズム傾向と、構成パターン・シェア心理を中心に調査した。複数ソースで「完了率」が再生数より重視され、近年は「いいね」より「保存・シェア」が強い配信シグナルとされる点で一致している。フックは冒頭1〜3秒で感情を一つに絞り、無音視聴対策としてテロップを即表示し、結果・変化を先出しする「Product/Outcome Showcase」型が最も強いとの指摘があった。構成は「フック(0-3秒)→約束(3-5秒)→本編→短いCTA」の型が定番で、日本語ソースでは冒頭で問いを立て終盤で答える「オープンループ」的手法や、視聴者がツッコみたくなる「余白」を残す手法が拡散に寄与するとされる。シェア理由は意外性・実用性・共感・感情的覚醒の4点に集約される傾向。ただし「1.5秒で判定」「維持率70%基準」等の具体的数値はベンダー系ブログの推測が多く、プラットフォーム公式の裏付けは乏しいため引き続き参考程度に留める。
+
+参考情報源:
+- [Hook Engineering: The Science of the First 3 Seconds in Short-Form Video (2026) (dev.to)](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9)
+- [8 Things All Viral TikToks Do in the First 3 Seconds (2026) (Opus)](https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026)
+- [15 TikTok Hooks That Are Hijacking the Algorithm Right Now (2026) (Opus)](https://www.opus.pro/blog/tiktok-hooks-hijacking-algorithm-2026)
+- [TikTok Algorithm 2026: Why Shares and Saves Matter More Than Likes (dev.to)](https://dev.to/stklen/tiktok-algorithm-2026-why-shares-and-saves-matter-more-than-likes-2gb4)
+- [Retention as New PageRank: TikTok's 2026 Mathematics of Viral SEO (webscraft.org)](https://webscraft.org/en/blog/retention-tse-noviy-pagerank-povedinkove-seo-ta-matematika-populyarnosti-tiktok-u-2026)
+- [Completion rate: the metric that became king (cut.pro)](https://cut.pro/en/blog/completion-rate-king-metric-clips-2026)
+- [バズる動画の作り方:2026年の実践ガイド (pixverse.ai)](https://pixverse.ai/ja/blog/how-to-create-a-viral-video)
+- [ショート動画で再現性ある"バズ"を生み出す3つの仕掛け (advertimes)](https://www.advertimes.com/?p=424992)
