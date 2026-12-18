@@ -1066,3 +1066,16 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [Completion rate: the metric that became king (cut.pro)](https://cut.pro/en/blog/completion-rate-king-metric-clips-2026)
 - [バズる動画の作り方:2026年の実践ガイド (pixverse.ai)](https://pixverse.ai/ja/blog/how-to-create-a-viral-video)
 - [ショート動画で再現性ある"バズ"を生み出す3つの仕掛け (advertimes)](https://www.advertimes.com/?p=424992)
+
+## 2026-12-18
+
+本日はフックの型、動画構成パターン、アルゴリズムの重視シグナル、シェア心理を横断的に調査した。フックに関しては、最初の1〜3秒以内(判定自体は1.5秒前後ともされる)に「前提・信頼性・結果の予告」のいずれかを提示すべきとの説が複数見られ、無音視聴が約4割を占めるため冒頭テロップも必須との指摘が多い。構成面では「フック→本編(文脈・価値)→ペイオフ」の3段型、またはそこに「ループ」を加えた4段型が定番とされ、視聴離脱は各パートの境界(トランジション)で起きやすいという指摘があった。アルゴリズム面では完了率・視聴時間が最重視シグナルで、近年は「いいね」より「シェア・保存」の比重が増している点が複数ソースで一致するが、「完了率70%で拡散」等の具体的閾値は検証不能な推測が多い。心理学的には、情報ギャップ理論(Loewenstein)とツァイガルニク効果に基づく「オープンループ」を終盤まで引っ張り、複数のループを重ねて終盤でまとめて回収する手法が視聴維持・リワォッチ向上に効くとされた。ただし出典の多くはマーケティング系ブログで、プラットフォーム公式の裏付けは限定的な点に注意が必要。
+
+参考情報源:
+- [Hook Engineering: The Science of the First 3 Seconds in Short-Form Video (2026) (dev.to)](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9)
+- [8 Things All Viral TikToks Do in the First 3 Seconds (2026) (Opus)](https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026)
+- [Short-Form Video Structure: Hook, Body, Payoff (Socialync)](https://www.socialync.io/blog/short-form-video-structure-guide-2026.md)
+- [TikTok Algorithm 2026: Why Shares and Saves Matter More Than Likes (dev.to)](https://dev.to/stklen/tiktok-algorithm-2026-why-shares-and-saves-matter-more-than-likes-2gb4)
+- [How TikTok Recommends Videos #FYP (SocialPilot)](https://socialpilot.co/blog/tiktok-algorithm)
+- [Open Loops: The Scroll-Stopping Trick (Socialync)](https://www.socialync.io/blog/open-loops-in-content-2026.md)
+- [The psychology behind viral short-form video: 5 cognitive triggers (dev.to)](https://dev.to/chisha_d5ceeffee4e27/the-psychology-behind-viral-short-form-video-5-cognitive-triggers-1jei)
