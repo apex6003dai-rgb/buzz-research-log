@@ -1079,3 +1079,17 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [How TikTok Recommends Videos #FYP (SocialPilot)](https://socialpilot.co/blog/tiktok-algorithm)
 - [Open Loops: The Scroll-Stopping Trick (Socialync)](https://www.socialync.io/blog/open-loops-in-content-2026.md)
 - [The psychology behind viral short-form video: 5 cognitive triggers (dev.to)](https://dev.to/chisha_d5ceeffee4e27/the-psychology-behind-viral-short-form-video-5-cognitive-triggers-1jei)
+
+## 2026-12-19
+
+ショート動画のバズ方法論を調査した。冒頭1.5〜3秒の「フック」が最重要とされ、音声オフでも伝わるテロップ表示、具体的な数字・固有名詞・結果を即座に見せる手法が有効と紹介されている。構成は「フック→緊張感→オチ(ペイオフ)」の三段型が定番で、オープンループを終盤まで引っ張るとリワッチ率が上がるとされる。アルゴリズム面では視聴維持率・完了率に加え、保存数・シェア数が「いいね」より重視される傾向が複数の記事で指摘された。心理学的には情報ギャップ理論(Loewenstein)やツァイガルニク効果、Berger&Milkmanの高覚醒感情(驚き・怒り・畏敬・ユーモア)がシェアを促す一方、PMC掲載論文は単純なクリックベイトのシェア効果拡大説に懐疑的な結果を示している。出典の多くはマーケティング系ブログ・ツールベンダーで、プラットフォーム公式の裏付けは限定的な点に留意。
+
+参考情報源:
+- [Hook Engineering: The Science of the First 3 Seconds in Short-Form Video (2026) (dev.to)](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9)
+- [8 Things All Viral TikToks Do in the First 3 Seconds (2026) (Opus)](https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026)
+- [TikTok Algorithm 2026: Why Shares and Saves Matter More Than Likes (dev.to)](https://dev.to/stklen/tiktok-algorithm-2026-why-shares-and-saves-matter-more-than-likes-2gb4)
+- [How Does the YouTube Shorts Algorithm Work in 2026? (vidIQ)](https://vidiq.com/blog/post/youtube-shorts-algorithm/)
+- [This Is Your Brain on Viral Content: What Psychology Says You'll Click On (HubSpot)](https://blog.hubspot.com/marketing/viral-content-psychology)
+- [The Psychology Behind Viral Content (Inc.)](https://www.inc.com/abigail-tracy/the-psychology-behind-viral-content.html)
+- [PMC: Clickbait and sharing on social media (NCBI)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8799425)
+- [TikTokスクリプトの書き方|バズる動画は「構成」が9割という話 (nemovideo)](https://www.nemovideo.com/ja-JP/blog/tiktok-script-guide)
