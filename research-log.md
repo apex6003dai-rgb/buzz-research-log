@@ -1093,3 +1093,16 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [The Psychology Behind Viral Content (Inc.)](https://www.inc.com/abigail-tracy/the-psychology-behind-viral-content.html)
 - [PMC: Clickbait and sharing on social media (NCBI)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8799425)
 - [TikTokスクリプトの書き方|バズる動画は「構成」が9割という話 (nemovideo)](https://www.nemovideo.com/ja-JP/blog/tiktok-script-guide)
+
+## 2026-12-20
+
+本日は冒頭フックの判定タイミングと、日本語圏の構成テンプレートを中心に調査した。複数の海外ブログは、アルゴリズムが動画の価値を判定するのは最初の1.5秒前後で、無音視聴(自動再生で音声オフ)が全体の約4割を占めるため、開始フレームでのテロップ表示が必須と指摘する。フック内容は抽象的な煽りより「結果・数字・固有名詞」など具体性の高い情報を置く手法が最も強いとされた。日本語の解説記事では、台本を「フック(冒頭3秒)→本編→CTA」の3部構成で組み、結論先出し型・問題提起型・数字提示型・否定警告型・実演型という5つのフック型から複数案を書いて比較選定する方法が紹介されている。自己啓発系なら「〇〇をやめたら変わった」型や「見落とされがちな習慣は△つ」型が使いやすい。心理面では、保存・シェアは「完了率」「再視聴」と並ぶ重要指標とされるが、具体的な閾値や効果量の数値は検証可能な一次データに乏しく、出典の多くはツールベンダー系ブログである点は引き続き留意が必要。
+
+参考情報源:
+- [8 Things All Viral TikToks Do in the First 3 Seconds (2026) (Opus)](https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026)
+- [The 5 TikTok Hook Types That Actually Go Viral in 2026 (Opus)](https://www.opus.pro/blog/tiktok-hooks-that-go-viral-2026)
+- [Viral Hooks for YouTube Shorts: 18 Ideas That Stop the Scroll in 2026 (vidIQ)](https://vidiq.com/blog/post/viral-video-hooks-youtube-shorts/)
+- [The Psychology of Short-Form Content: Why We Love Bite-Sized Videos (HubSpot)](https://blog.hubspot.com/marketing/short-form-video-psychology)
+- [short-form video (Sprout Social)](https://sproutsocial.com/insights/short-form-video)
+- [TikTokでバズる動画の作り方2026年版 (CapCut)](https://www.capcut.com/ja-jp/resource/how-to-make-viral-tiktok-videos-2026)
+- [TikTokスクリプトの書き方|バズる動画は「構成」が9割という話 (nemovideo)](https://www.nemovideo.com/ja-JP/blog/tiktok-script-guide)
