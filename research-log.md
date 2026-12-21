@@ -1106,3 +1106,19 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [short-form video (Sprout Social)](https://sproutsocial.com/insights/short-form-video)
 - [TikTokでバズる動画の作り方2026年版 (CapCut)](https://www.capcut.com/ja-jp/resource/how-to-make-viral-tiktok-videos-2026)
 - [TikTokスクリプトの書き方|バズる動画は「構成」が9割という話 (nemovideo)](https://www.nemovideo.com/ja-JP/blog/tiktok-script-guide)
+
+## 2026-12-21
+
+本日はアルゴリズムのランキング要因とシェア心理の理論面を調査した。複数の海外解説記事は、TikTok・YouTube Shortsとも「視聴完了率」「再視聴(ループ)」を最重要シグナルとし、いいねより保存・シェアの比重が増しているとする点でおおむね一致する。ただし順位や重みの数値はツールベンダー系ブログの推計で、公式発表の裏付けはない。シェア心理については、Loewensteinの「情報ギャップ理論」に基づくcuriosity gap(結果を伏せて続きを見たくさせる手法)と、「共有者が賢く・面白く・事情通に見えるか」を軸にしたsocial currency(社会的通貨)の2概念が繰り返し紹介されていた。YouTube Shorts独自の傾向としては、まず少数のシード視聴者に配信し早期の離脱率で以後の拡散可否を判定する仕組みが挙げられている。
+
+参考情報源:
+- [TikTok Algorithm Guide 2026 (Buffer)](https://buffer.com/library/tiktok-algorithm/)
+- [TikTok Algorithm 2026: Why Shares and Saves Matter More Than Likes (dev.to)](https://dev.to/stklen/tiktok-algorithm-2026-why-shares-and-saves-matter-more-than-likes-2gb4)
+- [The TikTok Algorithm Update: How it Works in 2025 (FanPageKarma)](https://www.fanpagekarma.com/insights/the-2025-tiktok-algorithm-what-you-need-to-know/)
+- [How Does the TikTok Algorithm Work: Myths and Best Practices (Sendible)](https://www.sendible.com/insights/how-does-tiktok-algorithm-work)
+- [How Does the YouTube Shorts Algorithm Work in 2026? (vidIQ)](https://vidiq.com/blog/post/youtube-shorts-algorithm/)
+- [A 2026 Guide to the YouTube Algorithm (Buffer)](https://buffer.com/youtube-algorithm/)
+- [The YouTuber's Guide to the Curiosity Gap (Descript)](https://www.descript.com/blog/article/the-youtubers-guide-to-the-curiosity-gap-how-to-keep-your-audiences-interest)
+- [What Makes a Video Go Viral: The Real Formula, Explained (Klap)](https://klap.app/blog/what-makes-a-video-go-viral)
+- [6 Emotional Triggers That Unlock Massive YouTube Views (vidIQ)](https://vidiq.com/blog/post/emotional-triggers-unlock-youtube-views)
+- [Viral Social Media Hooks: How to Stop the Scroll (Backstage)](https://www.backstage.com/magazine/article/social-media-hook-examples-80055/)
