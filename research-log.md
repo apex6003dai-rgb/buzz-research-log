@@ -1122,3 +1122,17 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [What Makes a Video Go Viral: The Real Formula, Explained (Klap)](https://klap.app/blog/what-makes-a-video-go-viral)
 - [6 Emotional Triggers That Unlock Massive YouTube Views (vidIQ)](https://vidiq.com/blog/post/emotional-triggers-unlock-youtube-views)
 - [Viral Social Media Hooks: How to Stop the Scroll (Backstage)](https://www.backstage.com/magazine/article/social-media-hook-examples-80055/)
+
+## 2026-12-22
+
+本日はフックの心理的根拠とプラットフォームの評価シグナルを改めて調査した。フック理論では「冒頭1〜3秒(判定は1.5秒前後とも)で前提・信頼性・結果の予告を示す」型が定番で、構成は「フック(0-3秒)→問題提起(3-15秒)→解決・ペイオフ(15-45秒)→CTA」の4段型が広く紹介されている。フック文言は抽象的な煽りより「ベネフィット+時間+具体性」「パターン・プロミス・プルーフ・ピボット」など具体的な数字・固有名詞を含む型が効果的とされる。アルゴリズム面では完了率・視聴維持率が最重視シグナルで、近年はいいねよりシェア・保存の比重が増している点が複数ソースで一致するが、「完了率70%で拡散」等の閾値は検証不可能な推計にとどまる。投稿直後の反応(初期視聴者の完了率・離脱率)で以後の拡散可否が決まるとの指摘も複数見られた。出典の多くはマーケティング系ブログ・ツールベンダーで、プラットフォーム公式の裏付けは限定的な点に留意。
+
+参考情報源:
+- [TikTok Hook Formulas That Drive 3-Second Holds (Opus)](https://www.opus.pro/blog/tiktok-hook-formulas)
+- [YouTube Shorts Hook Formulas That Drive 3-Second Holds (Opus)](https://www.opus.pro/blog/youtube-shorts-hook-formulas)
+- [15 TikTok Hooks That Are Hijacking the Algorithm Right Now (2026) (Opus)](https://www.opus.pro/blog/tiktok-hooks-hijacking-algorithm-2026)
+- [What Is a 3 Second Hook? The 2026 Guide for TikTok, Reels & Shorts (tlinky)](https://tlinky.com/3-second-hook/)
+- [How Does the YouTube Shorts Algorithm Work? (Shortimize)](https://www.shortimize.com/blog/how-does-youtube-shorts-algorithm-work))
+- [TikTok Algorithm 2026: Why Shares and Saves Matter More Than Likes (dev.to)](https://dev.to/stklen/tiktok-algorithm-2026-why-shares-and-saves-matter-more-than-likes-2gb4)
+- [Retention as New PageRank: TikTok's 2026 Mathematics of Viral SEO (webscraft.org)](https://webscraft.org/blog/retention-tse-noviy-pagerank-povedinkove-seo-ta-matematika-populyarnosti-tiktok-u-2026?lang=en)
+- [TikTok Algorithm 2025: Complete Guide for Marketers (Dataslayer)](https://www.dataslayer.ai/blog/tiktok-algorithm-2025-complete-guide-for-marketers)
