@@ -1136,3 +1136,17 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [TikTok Algorithm 2026: Why Shares and Saves Matter More Than Likes (dev.to)](https://dev.to/stklen/tiktok-algorithm-2026-why-shares-and-saves-matter-more-than-likes-2gb4)
 - [Retention as New PageRank: TikTok's 2026 Mathematics of Viral SEO (webscraft.org)](https://webscraft.org/blog/retention-tse-noviy-pagerank-povedinkove-seo-ta-matematika-populyarnosti-tiktok-u-2026?lang=en)
 - [TikTok Algorithm 2025: Complete Guide for Marketers (Dataslayer)](https://www.dataslayer.ai/blog/tiktok-algorithm-2025-complete-guide-for-marketers)
+
+## 2026-12-23
+
+本日はキャプション/タイトルの型と、心理トリガーの深掘りを中心に調査した。タイトルでは「結論を冒頭に置き前置きを削る」「数字(3〜7個目安)で期待値を明示する」「『誰も言わないコツ』型の逆張り」「『60秒で検証』のような信憑性のある具体的数値」が繰り返し推奨されている。心理面ではLoewensteinの情報ギャップ理論に基づくopen loop(疑問を開いたまま次の疑問を重ねる手法)が中心で、30秒未満の動画なら2〜3個、60秒未満で3〜4個のループが目安とされるが、多すぎると離脱を招く。アルゴリズム面はTikTok/Reels/Shortsとも完了率・保持率を最重視する点で一致するが、具体的な重み付け数値は未公開でブログの推計に過ぎない点は要留意。
+
+参考情報源:
+- [8 Things All Viral TikToks Do in the First 3 Seconds (2026) (Opus)](https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026)
+- [How Does the YouTube Shorts Algorithm Work in 2026? (vidIQ)](https://vidiq.com/blog/post/youtube-shorts-algorithm/)
+- [Short-Form Video Algorithm Changes in 2026 (CapCut)](https://www.capcut.com/create/short-form-video-algorithm-changes-2026)
+- [Open Loops: The Scroll-Stopping Trick (Socialync)](https://www.socialync.io/blog/open-loops-in-content-2026)
+- [The Science Behind "What Happens Next?" (Virlo)](https://virlo.ai/blog/the-science-behind-what-happens-next)
+- [10 Types of YouTube Titles That Go Insanely Viral (vidIQ)](https://vidiq.com/blog/post/types-of-youtube-titles-that-go-insanely-viral/)
+- [vidIQ Research: YouTube Title Formulas Study, July 2026 (vidIQ)](https://vidiq.com/research/youtube-title-formulas-study/)
+- [フック・緊張感・オチ:バズるクリップに共通するストーリー構成 (cut.pro)](https://cut.pro/ja/blog/viral-clip-story-structure-2026)
