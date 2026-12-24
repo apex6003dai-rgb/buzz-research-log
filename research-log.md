@@ -1150,3 +1150,17 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [10 Types of YouTube Titles That Go Insanely Viral (vidIQ)](https://vidiq.com/blog/post/types-of-youtube-titles-that-go-insanely-viral/)
 - [vidIQ Research: YouTube Title Formulas Study, July 2026 (vidIQ)](https://vidiq.com/research/youtube-title-formulas-study/)
 - [フック・緊張感・オチ:バズるクリップに共通するストーリー構成 (cut.pro)](https://cut.pro/ja/blog/viral-clip-story-structure-2026)
+
+## 2026-12-24
+
+本日は2026年末時点のアルゴリズム更新と自己啓発ジャンルの実態を調査した。TikTok/Reelsとも12月単体の公式な評価式変更は確認できず、直近の確定情報は2026年中盤までに留まる。共通して「完了率・平均視聴時間・リプレイ(ループ)」が最重視シグナルとされる一方、具体的な重み(例:完了率が高いほど到達倍率が上がる等)は未検証のベンダー推計にとどまる点は要注意。なおTikTokでは2025年3月以降、最低視聴時間なしでリプレイ毎に再生数が加算される仕様のため、ループ数単独の増加が評価上昇を意味するとは限らない。自己啓発ジャンル固有では、「モチベーションと継続力の違い」「2026年に辞めるべき3つのこと」のような逆張り・リスト型フックや、顔出しなしでAI音声・ストック映像を使う「フェイスレス運用」が定番化。一方で過度な自己改善プレッシャーへの反発(燃え尽き批判)も根強く、現実的な文脈を添えた動機付けの方が持続的な支持を得やすい傾向が見られた。
+
+参考情報源:
+- [TikTok Algorithm 2026: Why Shares and Saves Matter More Than Likes (dev.to)](https://dev.to/stklen/tiktok-algorithm-2026-why-shares-and-saves-matter-more-than-likes-2gb4)
+- [Instagram Reels Algorithm: What Changed and How It Works (SocialPilot, 2026)](https://www.socialpilot.co/blog/instagram-reels-algorithm)
+- [Short-Form Video Loop Count: How Repeat Views May Influence Recommendations (CapCut)](https://www.capcut.com/create/short-form-video-loop-count)
+- [The Science of Attention: Creating Short-Form Videos People Won't Skip (Social Media Examiner)](https://www.socialmediaexaminer.com/the-science-of-attention-creating-short-form-videos-people-wont-skip/)
+- [Shorts Retention Blueprint: AI & Data Signals (Virlo)](https://virvid.ai/blog/shorts-retention-blueprint-ai-data-signals)
+- [TikTok Self-Improvement Strategy 2026 (FluxNote)](https://fluxnote.io/guides/tiktok-self-improvement-strategy)
+- [TikTok Motivation Strategy 2026 (FluxNote)](https://fluxnote.io/guides/tiktok-motivation-strategy)
+- [#WorkOnYourself: How self-improvement has become a toxic trend on TikTok (Yahoo/Malaysia)](https://malaysia.news.yahoo.com/workonyourself-self-improvement-become-toxic-100726673.html)
