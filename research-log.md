@@ -1164,3 +1164,17 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [TikTok Self-Improvement Strategy 2026 (FluxNote)](https://fluxnote.io/guides/tiktok-self-improvement-strategy)
 - [TikTok Motivation Strategy 2026 (FluxNote)](https://fluxnote.io/guides/tiktok-motivation-strategy)
 - [#WorkOnYourself: How self-improvement has become a toxic trend on TikTok (Yahoo/Malaysia)](https://malaysia.news.yahoo.com/workonyourself-self-improvement-become-toxic-100726673.html)
+
+## 2026-12-25
+
+本日はフック・構成・シェア心理の基礎理論を横断的に再確認した。構成面では「冒頭0〜3秒でフック→中盤で約束の展開→結末で回収」という3段型が制作系ブログで一貫して推奨され、1.5〜3秒以内に「何の動画か」「見る理由」を両立させることが重要とされる。プラットフォーム別最適化(フレーミング・キャプション・音源をTikTok/Shorts/Reelsごとに調整)も定番の助言。心理学的根拠としては、Bergerらの研究(学生256名対象、2013年)で「喜び・驚きなど覚醒度の高い感情」がシェア意図を高め、「悲しみ」等の非活性感情はシェアを抑制することが示されている一方、完了率・視聴維持率と感情トリガーを直接結びつけた査読済み研究は見当たらず、「3秒で71%が離脱判断」等の具体的数値はベンダーブログの未検証な主張にとどまる。総じて、冒頭フックの重要性とシェア心理(感情の覚醒度)は学術的にも裏付けがあるが、アルゴリズムの正確な重み付けは非公開で推測の域を出ない点は引き続き要留意。
+
+参考情報源:
+- [TikTokでバズる動画の作り方2026年版 (CapCut)](https://www.capcut.com/ja-jp/resource/how-to-make-viral-tiktok-videos-2026)
+- [バズる動画の作り方:2026年の実践ガイド (PixVerse)](https://pixverse.ai/ja/blog/how-to-create-a-viral-video)
+- [TikTokでバズる方法|伸びる動画の作り方&アルゴリズム攻略 (theckb)](https://www.theckb.com/archive/how-to-go-viral-on-tik-tok/)
+- [What Is a 3 Second Hook? The 2026 Guide for TikTok, Reels & Shorts (tlinky)](https://tlinky.com/3-second-hook/)
+- [YouTube Shorts Hook Formulas That Drive 3-Second Holds (Opus)](https://www.opus.pro/blog/youtube-shorts-hook-formulas)
+- [The Psychological Secret Behind Viral YouTube Videos (New Republic)](https://newrepublic.com/article/120331/what-makes-something-go-viral)
+- [The science behind viral videos (University of Melbourne)](https://pursuit.unimelb.edu.au/articles/the-science-behind-viral-videos)
+- [What makes internet video go viral? (The Psychologist/BPS Research Digest)](https://bps.org.uk/research-digest/what-makes-internet-video-go-viral)
