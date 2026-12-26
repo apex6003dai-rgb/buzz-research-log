@@ -1178,3 +1178,22 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [The Psychological Secret Behind Viral YouTube Videos (New Republic)](https://newrepublic.com/article/120331/what-makes-something-go-viral)
 - [The science behind viral videos (University of Melbourne)](https://pursuit.unimelb.edu.au/articles/the-science-behind-viral-videos)
 - [What makes internet video go viral? (The Psychologist/BPS Research Digest)](https://bps.org.uk/research-digest/what-makes-internet-video-go-viral)
+
+## 2026-12-26
+
+今回はフック・視聴維持・心理トリガー・タイトル/キャプションを横断的に調査した。共通する結論は「最初の1〜3秒で動画内容と続きを見る理由を同時に提示する」こと。TikTokは1.5秒ほどで継続視聴の可否を判断するとの分析もあり、音声オフ再生が多いため冒頭からのテロップが推奨される。アルゴリズム面では視聴完了率・シェア数・保存数が「いいね」より重視される傾向が強まっており、YouTube Shortsではスワイプ率やループ率も重要指標とされる。心理トリガーとしては、Loewensteinの「好奇心ギャップ」理論(知っていることと知りたいことの差が行動を促す)やツァイガルニク効果(未完了のことへの緊張感)が繰り返し言及され、シェアには強い感情喚起と「社会的通貨」(賢く見える・役立つ情報を持っていると見られたい欲求)が関係するとされる。構成は「フック(0-3秒)→文脈説明(3-10秒)→価値提供(10-40秒)」の3段型が定番。タイトル/キャプションはハウツー・リスト・失敗談などの型を使い、1本に1つの強いアイデアに絞ることが推奨される。ただし出典の多くはマーケティング系ブログやツールベンダーの発信で、統計値は自己申告・未検証のものが多く、参考値として扱うべき点に留意。
+
+参考情報源:
+- [Opus Pro: 8 Things All Viral TikToks Do in the First 3 Seconds (2026)](https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026)
+- [Opus Pro: The 5 TikTok Hook Types That Actually Go Viral in 2026](https://www.opus.pro/blog/tiktok-hooks-that-go-viral-2026)
+- [tlinky: What Is a 3 Second Hook? The 2026 Guide for TikTok, Reels & Shorts](https://tlinky.com/3-second-hook/)
+- [Sendible: How Does the TikTok Algorithm Work: Myths and Best Practices](https://www.sendible.com/insights/how-does-tiktok-algorithm-work)
+- [dev.to: TikTok Algorithm 2026: Why Shares and Saves Matter More Than Likes](https://dev.to/stklen/tiktok-algorithm-2026-why-shares-and-saves-matter-more-than-likes-2gb4)
+- [vidIQ: How Does the YouTube Shorts Algorithm Work in 2026?](https://vidiq.com/blog/post/youtube-shorts-algorithm/)
+- [HubSpot: This Is Your Brain on Viral Content: What Psychology Says You'll Click On](https://blog.hubspot.com/marketing/viral-content-psychology)
+- [dev.to: The Psychology Behind Viral Short-Form Video: 5 Cognitive Triggers](https://dev.to/chisha_d5ceeffee4e27/the-psychology-behind-viral-short-form-video-5-cognitive-triggers-1jei)
+- [Inc.: How to Get Your Video to Go Viral](https://inc.com/christina-desmarais/how-to-get-your-video-to-go-viral.html)
+- [CapCut: TikTokでバズる動画の作り方2026年版](https://www.capcut.com/ja-jp/resource/how-to-make-viral-tiktok-videos-2026)
+- [nemovideo: TikTokスクリプトの書き方|バズる動画は「構成」が9割という話](https://www.nemovideo.com/ja-JP/blog/tiktok-script-guide)
+- [Metricool: TikTok Caption Tips to Help You Boost Engagement](https://metricool.com/tiktok-caption-tips-to-help-you-boost-engagement/)
+- [Opus Pro: How to Write Short-Form Titles that Earn Clicks](https://www.opus.pro/blog/write-short-form-titles-that-earn-clicks)
