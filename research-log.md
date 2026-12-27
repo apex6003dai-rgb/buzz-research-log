@@ -1197,3 +1197,18 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [nemovideo: TikTokスクリプトの書き方|バズる動画は「構成」が9割という話](https://www.nemovideo.com/ja-JP/blog/tiktok-script-guide)
 - [Metricool: TikTok Caption Tips to Help You Boost Engagement](https://metricool.com/tiktok-caption-tips-to-help-you-boost-engagement/)
 - [Opus Pro: How to Write Short-Form Titles that Earn Clicks](https://www.opus.pro/blog/write-short-form-titles-that-earn-clicks)
+
+## 2026-12-27
+
+今回は「フック」「アルゴリズム」「心理学的トリガー」の3方向から横断調査。(1)最初の数秒が最重要という点は各社一致するが、具体的な秒数(1.5秒/3秒)や離脱率などの数値は検証機関発表ではなく、クリッピングツール企業等の非公開データに基づく主張が多く、鵜呑みは危険。(2)プラットフォーム側は視聴維持率・完視聴率・リプレイ(ループ再生)・シェアを重視し、まず少数の視聴者層でテストして反応が悪いと配信を打ち切る「シードテスト」方式が共通して語られている。ただし公式の重み付け発表はなく、推測の域を出ない。(3)心理学面では「好奇心のギャップ(情報ギャップ理論)」と「ツァイガルニク効果(未完了タスクほど記憶に残る)」の組み合わせでオープンループを作り、動画終盤20%で回収する構成が有効とされる。ただしループを3〜4個以上重ねると視聴者が混乱するとの指摘もあり、感情的なシェア動機については査読済み研究が乏しく裏付けが弱い。全体として、定性的な傾向(冒頭の引き、完視聴率重視、感情喚起)は再現性があるが、具体的な数値はマーケティング業者の主張が多いため割り引いて参照すべき。
+
+参考情報源:
+- [Opus Pro: 8 Things All Viral TikToks Do in the First 3 Seconds (2026)](https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026)
+- [Opus Pro: TikTok Hook Formulas That Drive 3-Second Holds](https://www.opus.pro/blog/tiktok-hook-formulas)
+- [Virvid: Pattern Interrupts & Viral Openers in 2026](https://virvid.ai/blog/hooks-pattern-interrupts-viral-openers-in-2026)
+- [Buffer: How the YouTube Shorts Algorithm Works, According to YouTube](https://buffer.com/resources/youtube-shorts-algorithm/)
+- [Hootsuite: YouTube Shorts Algorithm](https://blog.hootsuite.com/youtube-shorts-algorithm/)
+- [vidIQ: How Does the YouTube Shorts Algorithm Work in 2026?](https://vidiq.com/blog/post/youtube-shorts-algorithm/)
+- [Descript: The YouTuber's Guide to the Curiosity Gap](https://www.descript.com/blog/article/the-youtubers-guide-to-the-curiosity-gap-how-to-keep-your-audiences-interest)
+- [HubSpot: How To Make Engaging Videos: 6 Psychology-Backed Hacks](https://blog.hubspot.com/marketing/psychology-hacks-for-making-engaging-videos)
+- [Socialync: Open Loops: The Scroll-Stopping Trick (2026)](https://www.socialync.io/blog/open-loops-in-content-2026)
