@@ -1212,3 +1212,20 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [Descript: The YouTuber's Guide to the Curiosity Gap](https://www.descript.com/blog/article/the-youtubers-guide-to-the-curiosity-gap-how-to-keep-your-audiences-interest)
 - [HubSpot: How To Make Engaging Videos: 6 Psychology-Backed Hacks](https://blog.hubspot.com/marketing/psychology-hacks-for-making-engaging-videos)
 - [Socialync: Open Loops: The Scroll-Stopping Trick (2026)](https://www.socialync.io/blog/open-loops-in-content-2026)
+
+## 2026-12-28
+
+本日はフック・アルゴリズム・シェア心理を再調査した。フックは「結論や結果を2秒以内に見せる」設計が定番で、音声オフ再生者が多いため冒頭テロップでの文脈提示も重要視される(Opus Proは34,635本のクリップ分析でこの傾向を主張するが、出典データは非公開で未検証)。アルゴリズムではTikTokが「いいね」より視聴維持率・完視聴率・シェア数/保存数を重視する傾向が続き、YouTube Shortsはスワイプ通過率・ループ率に加え、長尺動画と同様「視聴者満足度」指標への比重シフトが語られているが、いずれも公式文書ではなくクリエイターリエゾンの発言等の二次情報にとどまる。心理面ではJonah BergerのSTEPPSフレームワーク(社会的通貨・トリガー・感情・公共性・実用価値・物語性)やLoewensteinの好奇心ギャップ理論、Guadagnoらの研究(喜びなど覚醒度の高いポジティブ感情はシェアを促進し、悲しみ等の不活性感情は抑制する)が繰り返し参照された。総じて「冒頭の引き」「完視聴率重視」「感情喚起」という定性的傾向は各情報源で一貫するが、具体的な秒数や比率はマーケティング企業の未検証な推計が多く、参考値として割り引いて扱うべきである。
+
+参考情報源:
+- [Opus Pro: 8 Things All Viral TikToks Do in the First 3 Seconds (2026)](https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026)
+- [Opus Pro: TikTok Hook Formulas That Drive 3-Second Holds](https://www.opus.pro/blog/tiktok-hook-formulas)
+- [Opus Pro: YouTube Shorts Hook Formulas That Drive 3-Second Holds](https://www.opus.pro/blog/youtube-shorts-hook-formulas)
+- [dev.to: TikTok Algorithm 2026: Why Shares and Saves Matter More Than Likes](https://dev.to/stklen/tiktok-algorithm-2026-why-shares-and-saves-matter-more-than-likes-2gb4)
+- [Hootsuite: How the TikTok Algorithm Works](https://blog.hootsuite.com/tiktok-algorithm/)
+- [vidIQ: How Does the YouTube Shorts Algorithm Work in 2026?](https://vidiq.com/blog/post/youtube-shorts-algorithm/)
+- [dev.to: How the YouTube Shorts Algorithm Works in 2026 (and How to Beat It)](https://dev.to/clamper_ai/how-the-youtube-shorts-algorithm-works-in-2026-and-how-to-beat-it-4b2h)
+- [NPR: What Compels People To Share Certain Videos](https://www.npr.org/sections/13.7/2016/02/01/465138775/what-compels-people-to-share-certain-videos)
+- [Scientific American: The Secret to Online Success: What Makes Content Go Viral](https://www.scientificamerican.com/article/the-secret-to-online-success-what-makes-content-go-viral/)
+- [APA: Speaking of Psychology - Viral](https://www.apa.org/news/podcasts/speaking-of-psychology/viral)
+- [HubSpot: This Is Your Brain on Viral Content: What Psychology Says You'll Click On](https://blog.hubspot.com/marketing/viral-content-psychology)
