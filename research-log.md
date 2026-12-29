@@ -1229,3 +1229,18 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [Scientific American: The Secret to Online Success: What Makes Content Go Viral](https://www.scientificamerican.com/article/the-secret-to-online-success-what-makes-content-go-viral/)
 - [APA: Speaking of Psychology - Viral](https://www.apa.org/news/podcasts/speaking-of-psychology/viral)
 - [HubSpot: This Is Your Brain on Viral Content: What Psychology Says You'll Click On](https://blog.hubspot.com/marketing/viral-content-psychology)
+
+## 2026-12-29
+
+本日はInstagram Reelsのアルゴリズム、動画構成とCTAの配置、キャプションの長さに着目して調査した。Reelsでは視聴時間・完視聴率が最重要指標とされ、次いで「シェア数/リーチ」「いいね数/リーチ」が続くとの情報源が複数あり、フォロワー数より視聴維持率・リプレイを重視するとの説明も見られるが、いずれもMeta公式の裏付けはなく実務者コンセンサスの域を出ない。構成面では「フック→本編→ペイオフ(CTA)」の3幕構成が共通テンプレートとして挙げられ、広告寄りの情報源では「フック(0-3秒)→文脈→デモ→社会的証明→CTA(約25秒以降)」という5幕の詳細版も紹介される。CTAの配置は「離脱の多い動画では早めに提示すべき」との説と「終盤の余韻を壊さないよう曖昧な『フォローして』でなく具体的な行動を指示すべき」との説が併存し、単一の正解はない。キャプションについてはVirlo社のデータで1〜40文字程度の短いものが300文字超より閲覧数が高い傾向(約1.6倍 対 0.66倍)が示されたが、単一ベンダーの統計であり参考値にとどめるべき。
+
+参考情報源:
+- [SocialPilot: Instagram Reels Algorithm: What Changed and How It Works (September 2026)](https://www.socialpilot.co/blog/instagram-reels-algorithm)
+- [Later: Instagram Reels Algorithm](https://later.com/blog/instagram-reels-algorithm/)
+- [Epidemic Sound: How does the Instagram algorithm work in 2026?](https://www.epidemicsound.com/blog/how-the-instagram-algorithm-works/)
+- [Socialync: Short-Form Video Structure: Hook, Body, Payoff (2026)](https://www.socialync.io/blog/short-form-video-structure-guide-2026)
+- [Segwise: Anatomy of a Top-Performing Video Ad: A Frame-by-Frame Breakdown](https://segwise.ai/blog/anatomy-top-performing-video-ad-frame-by-frame)
+- [Impact Plus: How to Get More Views on Your Short-Form Videos](https://www.impactplus.com/blog/how-to-get-more-views-on-your-short-form-videos)
+- [Opus Pro: The Anatomy of a Viral TikTok in 2026: What 13.5M Clips Reveal](https://www.opus.pro/blog/anatomy-of-a-viral-tiktok-2026)
+- [Virlo: TikTok captions that go viral: real examples and data](https://virlo.ai/data/tiktok-captions)
+- [Metricool: TikTok Caption Tips to Help You Boost Engagement](https://metricool.com/tiktok-caption-tips-to-help-you-boost-engagement/)
