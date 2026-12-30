@@ -1244,3 +1244,18 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [Opus Pro: The Anatomy of a Viral TikTok in 2026: What 13.5M Clips Reveal](https://www.opus.pro/blog/anatomy-of-a-viral-tiktok-2026)
 - [Virlo: TikTok captions that go viral: real examples and data](https://virlo.ai/data/tiktok-captions)
 - [Metricool: TikTok Caption Tips to Help You Boost Engagement](https://metricool.com/tiktok-caption-tips-to-help-you-boost-engagement/)
+
+## 2026-12-30
+
+今回はフック設計とシェア心理のメタ分析に焦点を当てて調査した。各プラットフォームで一致する点は「最初の3秒」が生命線であること。一部の業者ブログは「1.5秒で判定される」とも主張するが公式根拠はなく仮説扱い。構成は「フック→文脈(オリエンテーション)→本編(セットアップ/進行)→ペイオフ→CTA」の多幕型が主流で、テキストオーバーレイと冒頭の動きが3秒維持率を上げるとの報告もある(単一ベンダーデータ)。心理学面ではJonah BergerのSTEPPSフレーム(社会的通貨・トリガー・感情・公開性・実用価値・物語性)が引用され続けており、特にBerger&Milkman(2012, JMR)の査読論文は「驚き・怒り・不安など高覚醒感情は拡散されやすく、悲しみのような低覚醒感情は拡散されにくい」と実証している。完視聴率については「70%閾値」等の数値が複数出回るが出典は不明瞭で、プラットフォームからの公式開示はない。全体として、具体的な秒数や重み付けの多くはベンダー独自データであり鵜呑みは禁物。
+
+参考情報源:
+- [Opus Pro: 8 Things All Viral TikToks Do in the First 3 Seconds (2026)](https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026)
+- [tlinky: What Is a 3 Second Hook? The 2026 Guide for TikTok, Reels & Shorts](https://tlinky.com/3-second-hook/)
+- [Opus Pro: TikTok Hook Formulas That Drive 3-Second Holds](https://www.opus.pro/blog/tiktok-hook-formulas)
+- [NestScale: 5+ Ways to Increase Hook Rate on TikTok & Reels in 2026](https://nestscale.com/blog/increase-tiktok-hook-rate.html)
+- [Socialync: Short-Form Video Structure: Hook, Body, Payoff](https://www.socialync.io/blog/short-form-video-structure-guide-2026.md)
+- [Faceless: How to Write Short-Form Video Scripts That Improve Watch Time](https://faceless.so/blog/short-form-video-script-guide-for-better-watch-time)
+- [Wharton Knowledge: Contagious — Jonah Berger on Why Things Catch On](https://knowledge.wharton.upenn.edu/article/contagious-jonah-berger-on-why-things-catch-on/)
+- [Wharton Faculty: Virality (Berger & Milkman, JMR 2012 working paper PDF)](https://faculty.wharton.upenn.edu/wp-content/uploads/2011/11/Virality.pdf)
+- [Scientific American: The Secret to Online Success — What Makes Content Go Viral](https://www.scientificamerican.com/article/the-secret-to-online-success-what-makes-content-go-viral/)
