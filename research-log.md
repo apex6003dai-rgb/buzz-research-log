@@ -1259,3 +1259,18 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [Wharton Knowledge: Contagious — Jonah Berger on Why Things Catch On](https://knowledge.wharton.upenn.edu/article/contagious-jonah-berger-on-why-things-catch-on/)
 - [Wharton Faculty: Virality (Berger & Milkman, JMR 2012 working paper PDF)](https://faculty.wharton.upenn.edu/wp-content/uploads/2011/11/Virality.pdf)
 - [Scientific American: The Secret to Online Success — What Makes Content Go Viral](https://www.scientificamerican.com/article/the-secret-to-online-success-what-makes-content-go-viral/)
+
+## 2026-12-31
+
+本日はフックの型とプラットフォーム別アルゴリズムのランキング要因の最新情報を横断的に確認した。フックについては「最初の3秒」が依然として共通認識だが、判定窓を1.5〜1.7秒とする情報源もあり数値は業者間でばらつく。構成は「フック(0-3秒)→約束/文脈(3-10秒)→本編→ペイオフ」の型が繰り返し紹介され、画面内テキストと冒頭の感情統一(音なし視聴対策)、10〜15秒以内の約束回収が実務上の共通助言。アルゴリズム面ではTikTokは視聴完了率とシェア数、Instagram Reelsは「リーチ当たりの送信(シェア)数」→視聴完了率→いいねの順を支持する情報源が多いが、いずれもプラットフォームの公式一次情報ではない。心理学トリガーに関する日本語文献は乏しく、英語圏ではツァイガルニク効果(未完了タスクへの記憶残存)や好奇心ギャップを見出し・構成に応用する例が目立った。総じて数値的指標はベンダー独自調査に依存しており、一次情報での裏付けが乏しい点は要注意。
+
+参考情報源:
+- [Opus Pro: 8 Things All Viral TikToks Do in the First 3 Seconds (2026)](https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026)
+- [Opus Pro: YouTube Shorts Hook Formulas That Drive 3-Second Holds](https://www.opus.pro/blog/youtube-shorts-hook-formulas)
+- [captions.ai: Video Hooks — How to Write a Scroll-Stopping Opening](https://captions.ai/blog/video-hooks-how-to-write-a-scroll-stopping-opening)
+- [tlinky: What Is a 3 Second Hook? The 2026 Guide for TikTok, Reels & Shorts](https://tlinky.com/3-second-hook/)
+- [Social Media Examiner: short-form video retention science](https://www.socialmediaexaminer.com/?p=278394)
+- [vidIQ: 6 Emotional Triggers That Unlock Massive YouTube Views](https://vidiq.com/blog/post/emotional-triggers-unlock-youtube-views)
+- [HubSpot: Psychology Hacks for Making Engaging Videos](https://blog.hubspot.com/marketing/psychology-hacks-for-making-engaging-videos)
+- [dev.to: TikTok Algorithm 2026 — Why Shares and Saves Matter More Than Likes](https://dev.to/stklen/tiktok-algorithm-2026-why-shares-and-saves-matter-more-than-likes-2gb4)
+- [SocialPilot: Instagram Reels Algorithm — What Changed and How It Works (2026)](https://www.socialpilot.co/blog/instagram-reels-algorithm)
