@@ -1274,3 +1274,15 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - [HubSpot: Psychology Hacks for Making Engaging Videos](https://blog.hubspot.com/marketing/psychology-hacks-for-making-engaging-videos)
 - [dev.to: TikTok Algorithm 2026 — Why Shares and Saves Matter More Than Likes](https://dev.to/stklen/tiktok-algorithm-2026-why-shares-and-saves-matter-more-than-likes-2gb4)
 - [SocialPilot: Instagram Reels Algorithm — What Changed and How It Works (2026)](https://www.socialpilot.co/blog/instagram-reels-algorithm)
+
+## 2027-01-01
+
+ショート動画バズの方法論を再調査。フック設計では冒頭1.5〜3秒で視聴継続が決まるとの見方が多く、人物を早く映す・4秒おきのパターンインタラプトで離脱を防ぐ手法が支持される(ただし出典は実証研究ではなく実務者ブログが中心で数値はばらつく)。心理学面ではLoewensteinの「情報ギャップ理論」が引用され、好奇心は逆U字型で強まるため、全部見せずに部分的に見せる構成が推奨される。プラットフォーム傾向では、YouTube Shortsはスワイプ率・ループ再生・シェアを重視し完了率が重要、Instagram Reelsは保存・シェア・DM転送が発見の鍵とされる。いずれも公式ランキング基準は非公開で、数値は未検証として扱うべき。自社データ(リテンションカーブ)での検証が最も確実という結論。
+
+参考情報源:
+- https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026
+- https://tlinky.com/3-second-hook/
+- https://dev.to/chisha_d5ceeffee4e27/the-psychology-behind-viral-short-form-video-5-cognitive-triggers-1jei
+- https://clutch.co/resources/what-makes-viewers-watch
+- https://vidiq.com/blog/post/youtube-shorts-algorithm
+- https://www.socialpilot.co/blog/instagram-reels-algorithm
