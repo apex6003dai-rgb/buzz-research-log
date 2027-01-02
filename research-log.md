@@ -1286,3 +1286,17 @@ Instagram Reelsのアルゴリズムは「いいね」より深いシグナル�
 - https://clutch.co/resources/what-makes-viewers-watch
 - https://vidiq.com/blog/post/youtube-shorts-algorithm
 - https://www.socialpilot.co/blog/instagram-reels-algorithm
+
+## 2027-01-02
+
+本日はランキング信号とシェア心理を中心に再調査。各プラットフォームとも「視聴完了率」を最重要指標とする情報源が多く、TikTokは完了率とシェア数、Instagram Reelsは「リーチ当たりの送信(シェア)数」を最優先とする見方が引き続き有力だが、いずれもベンダー推計で公式一次情報の裏付けは乏しい。フック面では冒頭0〜3秒で結果・変化を見せる「プロダクト/アウトカム型」フックが高パフォーマンスとする業者調査(3万本超の動画分析)があり、画面内テキストと動きの組み合わせで3秒維持率が最大50%向上するとの報告もあるが方法論は非公開。シェア心理に関する一次研究は引き続き乏しく、英語圏ではBerger & Milkmanの「高覚醒感情(畏怖・怒り・不安など)がシェアを促す」という知見が繰り返し引用される一方、新規の学術的裏付けは見当たらなかった。結論として数値指標は業者間でばらつきが大きく、自社のリテンション/シェアデータでの検証が最も信頼できるという姿勢は従来と変わらない。
+
+参考情報源:
+- https://www.opus.pro/blog/viral-tiktoks-first-3-seconds-2026
+- https://www.opus.pro/blog/tiktok-hook-formulas
+- https://nestscale.com/blog/increase-tiktok-hook-rate.html
+- https://dev.to/stklen/tiktok-algorithm-2026-why-shares-and-saves-matter-more-than-likes-2gb4
+- https://webscraft.org/en/blog/retention-tse-noviy-pagerank-povedinkove-seo-ta-matematika-populyarnosti-tiktok-u-2026
+- https://ytshark.com/youtube-shorts-algorithm/
+- https://blog.hubspot.com/marketing/short-form-video-psychology
+- https://www.advertimes.com/?p=507293
